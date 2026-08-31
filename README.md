@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Network Monitoring Tool
 
 GEC Bhavnagar — Computer Networks (BE05000171) — PBL Activity 1 / Micro Project
@@ -56,3 +57,7 @@ python main.py --module chart
 - Traceroute and packet capture require elevated privileges on Windows.
 - All targets, intervals and file paths are configurable in `config.py` —
   nothing is hard-coded inside the modules themselves.
+=======
+# Network_monitoring_tool
+problem-based leaning activity for computer networking 
+>>>>>>> 2fdad1d0b05124502208dd26d18dd8168232fef4
